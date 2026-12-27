@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: missao-estelar
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
